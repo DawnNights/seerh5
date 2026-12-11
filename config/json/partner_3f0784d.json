@@ -399,6 +399,36 @@
             "cost": 8,
             "bitbuf": 0,
             "choice": 35
+        },
+        {
+            "id": 41,
+            "type": "2",
+            "partnerName": "霜月悬天",
+            "partnerNumber": 3,
+            "partnerMonsterId": "4147|4178|4096",
+            "cost": 8,
+            "bitbuf": 0,
+            "choice": 36
+        },
+        {
+            "id": 42,
+            "type": "2",
+            "partnerName": "圣裔心响",
+            "partnerNumber": 5,
+            "partnerMonsterId": "4054|4258|4043|4072|4088",
+            "cost": 8,
+            "bitbuf": 0,
+            "choice": 37
+        },
+        {
+            "id": 43,
+            "type": "2",
+            "partnerName": "冥界之律",
+            "partnerNumber": 2,
+            "partnerMonsterId": "3592|3396",
+            "cost": 8,
+            "bitbuf": 0,
+            "choice": 38
         }
     ]
 }
